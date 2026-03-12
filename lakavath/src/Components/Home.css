@@ -1,0 +1,124 @@
+/* Home Page */
+
+.home{
+height:90vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+
+background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJvvHjCJpY6AwWyQBxW3E-JDNrhJZ7ZHX09Q&s");
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.hero-section{
+background:rgba(0,0,0,0.6);
+padding:50px;
+border-radius:10px;
+max-width:600px;
+}
+
+.hero-section h1{
+font-size:40px;
+margin-bottom:15px;
+}
+
+.hero-section p{
+font-size:18px;
+margin-bottom:30px;
+}
+
+/* Buttons */
+
+.home-buttons{
+display:flex;
+justify-content:center;
+gap:20px;
+}
+
+.btn{
+background:#ff6600;
+border:none;
+padding:12px 25px;
+font-size:16px;
+color:white;
+border-radius:5px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#e65c00;
+transform:scale(1.05);
+}
+
+.btn-outline{
+background:transparent;
+border:2px solid white;
+padding:12px 25px;
+font-size:16px;
+color:white;
+border-radius:5px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn-outline:hover{
+background:white;
+color:black;
+}
+
+
+
+
+/* logo */
+
+.logo-section{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo-img{
+width:40px;
+height:40px;
+object-fit:contain;
+}
+
+/*  header  */
+
+/* Navbar container */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #5b7394;
+  padding: 15px 40px;
+}
+
+/* Website title */
+.navbar h1 {
+  color: white;
+  margin: 0;
+}
+
+/* Nav links container */
+.nav-links {
+  display: flex;
+  gap: 25px;   /* This creates space between links */
+}
+
+/* Nav links */
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* Hover effect */
+.nav-links a:hover {
+  color: #60a5fa;
+}

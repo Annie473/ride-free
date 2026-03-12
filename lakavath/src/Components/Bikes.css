@@ -1,0 +1,115 @@
+/* =======================
+   General Styles
+======================= */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+}
+
+h2, h3 {
+  margin: 0;
+}
+
+/* =======================
+   Bike Section
+======================= */
+.bike-section {
+  padding: 50px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.bike-section h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #1f2937;
+  font-weight: 700;
+}
+
+/* =======================
+   Bike Container (Grid)
+======================= */
+.bike-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+/* =======================
+   Bike Card
+======================= */
+.bike-card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+.bike-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.bike-card h3 {
+  margin-top: 15px;
+  font-size: 1.3rem;
+  color: #111827;
+}
+
+.bike-card p {
+  margin: 10px 0;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+/* =======================
+   Buttons
+======================= */
+.bike-card .btn {
+  background-color: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.bike-card .btn:hover {
+  background-color: #1e40af;
+  transform: translateY(-2px);
+}
+
+/* =======================
+   Hover Effects
+======================= */
+.bike-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.bike-card:hover img {
+  transform: scale(1.05);
+}
+
+/* =======================
+   Responsive Adjustments
+======================= */
+@media (max-width: 768px) {
+  .bike-section {
+    padding: 40px 15px;
+  }
+
+  .bike-section h2 {
+    font-size: 2rem;
+  }
+}
