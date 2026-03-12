@@ -1,14 +1,14 @@
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 
+import "./App.css";
 
-
-import Navbar from './Components/Navbar';
-import Home from './Components/Home';
-import AboutUs from './Components/AboutUs';
-import Bikes from './Components/Bikes';
-import Contact from './Components/Contact';
-import Register from './Components/Register';
-import Login from './Components/Login';
+import Navbar from './components/Navbar';
+import Home from './components/Home';
+import AboutUs from './components/AboutUs';
+import Bikes from './components/Bikes';
+import Contact from './components/Contact';
+import Register from './components/Register';
+import Login from './components/Login';
 
 function App() {
   return (
